@@ -1,6 +1,0 @@
-description: "Shared root namespace for BIPM publications."
-homepage: "https://rule.codes"
-readme:
-  family: E
-embedded-target: BIPM
-class: standard

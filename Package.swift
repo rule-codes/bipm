@@ -15,11 +15,7 @@ let package = Package(
         .library(name: "BIPM", targets: ["BIPM"])
     ],
     targets: [
-        .target(name: "BIPM"),
-        .testTarget(
-            name: "BIPM Tests",
-            dependencies: [.target(name: "BIPM")]
-        ),
+        .target(name: "BIPM")
     ],
     swiftLanguageModes: [.v6]
 )

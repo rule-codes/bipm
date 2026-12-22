@@ -1,8 +1,30 @@
 # bipm
 
-Use this package when you write a Swift package for a BIPM publication and need the shared `BIPM` namespace to put it in. The `BIPM` product declares one empty enum, `BIPM`, and nothing else. Each publication's package extends it, as bipm-international-system-of-units does, so code from different BIPM packages meets under one name.
+Use this package when you write a Swift package for a BIPM publication and need the shared BIPM namespace to put it in.
 
-## Laws
+Class: standard.
 
-- `BIPM` is an enum with no cases and no members. It cannot be made into a value; it only names a place for other packages' types.
-- The package has no dependencies.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/bipm", branch: "main")`
+- `.product(name: "BIPM", package: "bipm")`
+
+## Products
+
+- `BIPM` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### BIPM
+
+- `BIPM` (enum)

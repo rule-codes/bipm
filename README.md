@@ -1,4 +1,4 @@
-# bipm
+# bipm-publications
 
 Use this package when you write a Swift package for a BIPM publication and need the shared BIPM namespace to put it in.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/bipm", branch: "main")`
-- `.product(name: "BIPM", package: "bipm")`
+- `.package(url: "https://github.com/rule-codes/bipm-publications", branch: "main")`
+- `.product(name: "BIPM", package: "bipm-publications")`
 
 ## Products
 
